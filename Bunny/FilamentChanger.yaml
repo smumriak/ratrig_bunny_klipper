@@ -12,6 +12,27 @@ selectorServoAngles:
 filamentCutterServoAngles:
   up: 27
   down: 117
+filamentWiperServoAngles:
+  up: 169
+  down: 99.5
+servoTravelTimes:
+  selectorServo: 0.4
+  filamentCutterServo: 0.3
+  filamentWiperServo: 0.5
+selector:
+  gatePositions:
+  - 1.9
+  - 24.3
+  - 46.4
+  - 70.1
+  - 92.8
+  - 116.0
+  - 138.4
+  - 160.8
+  - 184.0
+  homingBackOff: 10
+  homingOvertravel: 30
+  homingTolerance: 0.5
 filamentSpeeds:
   filamentInExtruderTest: 30
   preciseFilamentMove: 30
@@ -21,6 +42,8 @@ filamentSpeeds:
   purge: 270
 movementSpeeds:
   selectorHomingTest: 10
+  selector: 200
+  selectorHoming: 60
 accelerations:
   feeder: 2000
   selector: 600
