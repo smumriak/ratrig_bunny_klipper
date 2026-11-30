@@ -36,6 +36,8 @@ selector:
   stallThreshold: 88
 encoder:
   resolution: 1.962067
+extruder:
+  minimumTemperature: 215.0
 filamentSpeeds:
   filamentInExtruderTest: 30.0
   preciseFilamentMove: 30.0
