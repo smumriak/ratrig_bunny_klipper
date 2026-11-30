@@ -1,11 +1,12 @@
 distances:
   parking: 69.3
   encoder: 82.3
-  extruder: 0.0
+  extruder: 997.3
   coolingTube: 0.0
-  cutter: 0.0
-  hotend: 0.0
-loadingSequence: []
+  cutter: 1054.8
+  hotend: 1077.8
+loadingSequence:
+- sensorBeforeExtruder
 selectorServoAngles:
   up: 154.0
   down: 75.0
