@@ -1,19 +1,19 @@
 distances:
-  parking: 0
-  encoder: 0
-  extruder: 0
-  coolingTube: 0
-  cutter: 0
-  hotend: 0
+  parking: 0.0
+  encoder: 0.0
+  extruder: 0.0
+  coolingTube: 0.0
+  cutter: 0.0
+  hotend: 0.0
 loadingSequence: []
 selectorServoAngles:
-  up: 154
-  down: 75
+  up: 154.0
+  down: 75.0
 filamentCutterServoAngles:
-  up: 27
-  down: 117
+  up: 27.0
+  down: 117.0
 filamentWiperServoAngles:
-  up: 169
+  up: 169.0
   down: 99.5
 servoTravelTimes:
   selectorServo: 0.4
@@ -30,21 +30,22 @@ selector:
   - 138.4
   - 160.8
   - 184.0
-  homingBackOff: 10
-  homingOvertravel: 30
+  homingBackOff: 10.0
+  homingOvertravel: 30.0
   homingTolerance: 0.5
+  stallThreshold: 88
 filamentSpeeds:
-  filamentInExtruderTest: 30
-  preciseFilamentMove: 30
-  semiPreciseFilamentMove: 60
-  roughFilamentMove: 150
-  extruderYank: 220
-  purge: 270
+  filamentInExtruderTest: 30.0
+  preciseFilamentMove: 30.0
+  semiPreciseFilamentMove: 60.0
+  roughFilamentMove: 150.0
+  extruderYank: 220.0
+  purge: 270.0
 movementSpeeds:
-  selectorHomingTest: 10
-  selector: 200
-  selectorHoming: 60
+  selectorHomingTest: 10.0
+  selector: 200.0
+  selectorHoming: 60.0
 accelerations:
-  feeder: 2000
-  selector: 600
-purgeLength: 70
+  feeder: 2000.0
+  selector: 600.0
+purgeLength: 70.0
