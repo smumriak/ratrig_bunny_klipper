@@ -43,7 +43,7 @@ extruder:
 cutter:
   startX: 140.0
   startY: 29.7
-  endX: 199.8
+  endX: 201.8
   swipeSpeed: 160.0
   travelSpeed: 250.0
   zLift: 5.0
