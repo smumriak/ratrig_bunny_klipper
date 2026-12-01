@@ -38,6 +38,9 @@ selector:
   stallThreshold: 88
 encoder:
   resolution: 1.8808777429467085
+gear:
+  sensorHomingCurrentPercent: 50.0
+  extruderHomingCurrentPercent: 50.0
 extruder:
   minimumTemperature: 215.0
 cutter:
