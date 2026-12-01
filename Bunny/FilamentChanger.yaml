@@ -1,6 +1,7 @@
 distances:
   parking: 69.3
   encoder: 82.3
+  sensorBeforeExtruder: 970.3
   extruder: 997.3
   coolingTube: 0.0
   cutter: 1054.8
