@@ -36,9 +36,29 @@ selector:
   homingTolerance: 0.5
   stallThreshold: 88
 encoder:
-  resolution: 1.962067
+  resolution: 1.8808777429467085
 extruder:
   minimumTemperature: 215.0
+cutter:
+  startX: 140.0
+  startY: 26.7
+  endX: 198.8
+  swipeSpeed: 160.0
+  travelSpeed: 250.0
+  zLift: 5.0
+  zLiftSpeed: 15.0
+  retractLength: 23.0
+wiper:
+  safeZ: 20.0
+  boxX: 193.0
+  boxY: 163.0
+  boxWidth: 7.0
+  boxHeight: 36.0
+  xStep: 0.5
+  travelSpeed: 400.0
+  travelZSpeed: 50.0
+  wipingSpeed: 400.0
+  frontStrokeSpeed: 200.0
 filamentSpeeds:
   filamentInExtruderTest: 30.0
   preciseFilamentMove: 30.0
@@ -46,6 +66,7 @@ filamentSpeeds:
   roughFilamentMove: 150.0
   extruderYank: 220.0
   purge: 270.0
+  nozzleLoad: 15.0
 movementSpeeds:
   selectorHomingTest: 10.0
   selector: 200.0
