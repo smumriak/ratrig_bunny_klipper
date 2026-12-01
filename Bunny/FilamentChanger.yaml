@@ -69,7 +69,7 @@ filamentSpeeds:
   semiPreciseFilamentMove: 60.0
   roughFilamentMove: 150.0
   extruderYank: 220.0
-  purge: 270.0
+  purge: 4.5
   nozzleLoad: 15.0
 movementSpeeds:
   selectorHomingTest: 10.0
@@ -78,4 +78,23 @@ movementSpeeds:
 accelerations:
   feeder: 2000.0
   selector: 600.0
-purgeLength: 70.0
+purgeLength: 90.0
+purge:
+  x: -2.0
+  y: -2.0
+  zLift: 5.0
+  zLiftSpeed: 15.0
+  travelSpeed: 250.0
+  fanSpeed: 0.2
+  retractLength: 2.0
+  coolingFanSpeed: 0.5
+  liftBeforeCooling: 2.0
+  coolingTime: 5.0
+  liftAfterCooling: 18.0
+  liftSpeed: 4.5
+  sweepXPositions:
+  - 120.0
+  - 50.0
+  - 120.0
+  - 50.0
+  sweepSpeed: 450.0
