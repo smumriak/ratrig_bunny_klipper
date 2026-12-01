@@ -48,7 +48,7 @@ cutter:
   travelSpeed: 250.0
   zLift: 5.0
   zLiftSpeed: 15.0
-  retractLength: 23.0
+  retractLength: 10.0
 wiper:
   safeZ: 20.0
   boxX: 193.0
