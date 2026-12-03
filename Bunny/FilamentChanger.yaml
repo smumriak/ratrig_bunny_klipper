@@ -98,3 +98,9 @@ purge:
   - 120.0
   - 50.0
   sweepSpeed: 450.0
+knownPositions:
+  tolerance: 0.02
+  travelZ: 5.0
+  travelSpeed: 300.0
+  zSpeed: 15.0
+  touchNozzleTemperature: 150.0
