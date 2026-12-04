@@ -42,7 +42,7 @@ gear:
   sensorHomingCurrentPercent: 50.0
   extruderHomingCurrentPercent: 50.0
 extruder:
-  minimumTemperature: 215.0
+  minimumTemperature: 205.0
 cutter:
   startX: 140.0
   startY: 29.7
