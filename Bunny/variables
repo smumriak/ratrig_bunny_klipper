@@ -34,4 +34,9 @@ ercf_statistics_gate_6 = {'pauses': 0, 'loads': 0, 'load_distance': 5481.679, 'l
 ercf_statistics_gate_7 = {'pauses': 0, 'loads': 0, 'load_distance': 11648.525, 'load_delta': 284.676, 'unloads': 0, 'unload_distance': 6088.477, 'unload_delta': 115.948, 'servo_retries': 5, 'load_failures': 2, 'unload_failures': 4}
 ercf_statistics_gate_8 = {'pauses': 4, 'loads': 0, 'load_distance': 34385.092, 'load_delta': -72.05, 'unloads': 0, 'unload_distance': 20323.31, 'unload_delta': 617.047, 'servo_retries': 50, 'load_failures': 24, 'unload_failures': 0}
 ercf_statistics_swaps = {'total_swaps': 71, 'time_spent_loading': 2430.3, 'time_spent_unloading': 3077.9, 'total_pauses': 5, 'time_spent_paused': 0.10402321815490723}
+filament_changer_state = '{"isSelectorHomed":true,"positionAdjustment":0,"filamentPosition":"parking","selectedGate":0,"filamentCutterServoPosition":"up","selectorServoPosition":"up","lastFailure":{"failureDescription":"The gear pushed the filament on 20.0 mm in 1 mm steps towards the toolhead\'s sensor before the extruder\'s gears, and the encoder saw 19.75 mm of it without the sensor seeing the filament: the sensor is further along than distances.sensorBeforeExtruder places it, missed the filament, or the filament stuck in the tube or met the extruder\'s gears. The selector servo stays down, holding the filament, and FilamentChanger believes it is in the tube","selectedGate":0,"operationName":"B_LOAD_FILAMENT","filamentPosition":"inTube"},"filamentWiperServoPosition":"unknown"}'
+x_pass_1_sgthrs = 61
+x_pass_2_sgthrs = 28
+y_pass_1_sgthrs = 71
+y_pass_2_sgthrs = 14
 
