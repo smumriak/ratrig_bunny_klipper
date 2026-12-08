@@ -87,7 +87,7 @@ purge:
   travelSpeed: 250.0
   fanSpeed: 0.2
   retractLength: 2.0
-  coolingFanSpeed: 0.5
+  coolingFanSpeed: 1.0
   liftBeforeCooling: 2.0
   coolingTime: 5.0
   liftAfterCooling: 18.0
