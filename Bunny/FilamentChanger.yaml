@@ -39,7 +39,7 @@ selector:
 encoder:
   resolution: 1.8808777429467085
 gear:
-  sensorHomingCurrentPercent: 100.0
+  sensorHomingCurrentPercent: 50.0
   extruderHomingCurrentPercent: 50.0
 extruder:
   minimumTemperature: 205.0
